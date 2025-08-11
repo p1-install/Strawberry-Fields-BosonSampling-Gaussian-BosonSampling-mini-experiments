@@ -1,0 +1,104 @@
+{
+  "project": "GBS Mini (synthetic demo)",
+  "note": "these are classical synthetic samples using independent-Poisson approximation (not actual quantum hardware). Use to validate pipeline and visuals.",
+  "modes": 4,
+  "squeezing_r": 0.8,
+  "mean_photons_per_mode": 0.7887322355974427,
+  "shots": 2000,
+  "cutoff": 6,
+  "seed": 42,
+  "unique_outcomes": 219,
+  "top_outcome_counts": [
+    {
+      "outcome": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "count": 77
+    },
+    {
+      "outcome": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "count": 73
+    },
+    {
+      "outcome": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "count": 73
+    },
+    {
+      "outcome": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "count": 70
+    },
+    {
+      "outcome": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "count": 62
+    },
+    {
+      "outcome": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "count": 60
+    },
+    {
+      "outcome": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "count": 57
+    },
+    {
+      "outcome": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "count": 55
+    },
+    {
+      "outcome": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "count": 54
+    },
+    {
+      "outcome": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "count": 49
+    }
+  ],
+  "kl_empirical_vs_theoretical": 0.05968634197504285
+}

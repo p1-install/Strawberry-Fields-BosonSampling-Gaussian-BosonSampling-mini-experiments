@@ -1,0 +1,5 @@
+matplotlib
+scipy
+# photonic libs (optional for full features)
+strawberryfields
+thewalrus
